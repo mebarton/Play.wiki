@@ -1,0 +1,6 @@
+Welcome to the Play wiki!
+=Header 1=
+
+==Lower header==
+
+=Header 2=
